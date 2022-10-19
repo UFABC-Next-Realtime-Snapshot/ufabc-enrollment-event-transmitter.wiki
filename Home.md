@@ -19,7 +19,7 @@ Essa aplicação tem como objetivo receber eventos de entrada e saída de alunos
 
 |              | José | Pedro | Jonathan | Thales | Guilherme |
 |--------------|------|-------|----------|--------|-----------|
-| Java         |      |       |          |        |           |
-| Java Quarkus |      |       |          |        |           |
+| Java         |   A   |   A    |     B     |   A     |       B    |
+| Java Quarkus |   C   |   C    |     B     |     A   |      C     |
 
 Preencha a tabela acima de acordo com a tabela de conceitos.
