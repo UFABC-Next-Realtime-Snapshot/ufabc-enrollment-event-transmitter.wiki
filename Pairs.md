@@ -1,8 +1,8 @@
 
-|           | José | Pedro | Jonathan | Thales |
+|           | Marcus| Pedro | Jonathan | Thales |
 |-----------|------|-------|----------|--------|
-| Guilherme |      |       | X        |        |
-| Thales    |      |       | X        |        |
-| Jonathan  |      |       |          | X      |
-| Pedro     | X    |       |          |        |
-| José      |      | X     |          |        |
+| Guilherme |      | X     |          |  X      |
+| Thales    |      |       |         |        |
+| Jonathan  |      |       |          |       |
+| Pedro     | X    |       |  X        |        |
+| Marcus      |      | X     |          |        |
